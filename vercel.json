@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/index.ts": {
+      "includeFiles": "system_prompt.txt",
+      "maxDuration": 60
+    }
+  },
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/index" },
+    { "source": "/chats", "destination": "/api/index" },
+    { "source": "/chats/(.*)", "destination": "/api/index" },
+    { "source": "/tts", "destination": "/api/index" },
+    { "source": "/transcribe", "destination": "/api/index" },
+    { "source": "/stop_agent", "destination": "/api/index" },
+    {
+      "source": "/((?!api/|chats|tts|transcribe|stop_agent|static/|assets/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

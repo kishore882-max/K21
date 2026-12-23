@@ -1,0 +1,6 @@
+{
+  "name": "Agent K",
+  "description": "Expressive Tamil, Tanglish, and English AI chat agent with live web search grounding, voice input/output, multimodal attachments, and chat history.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
